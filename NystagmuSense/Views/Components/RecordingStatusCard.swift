@@ -48,7 +48,7 @@ struct RecordingStatusCard: View {
                       systemImage: positioning.isReady ? "checkmark.circle.fill" : "ruler")
                     .font(.headline)
                     .foregroundStyle(positioning.isReady ? .green : positioning == .noFace ? .red : .orange)
-                Text("Hold the phone about \(Int(DistanceGate.recommendedCm.lowerBound))–\(Int(DistanceGate.recommendedCm.upperBound)) cm from your eyes (approximate ARKit camera-to-eye distance, uncalibrated).")
+                Text("Keep your eyes about \(Int(DistanceGate.recommendedCm.lowerBound))–\(Int(DistanceGate.recommendedCm.upperBound)) cm from the front camera. Hold still for one second.")
                     .font(.caption)
                 HStack {
                     Button("Start Trial", action: onStart)
