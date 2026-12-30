@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+xcuserdata/
+trials/
+PaperMaterials/
+analysis/**/*.csv
+analysis/**/*.png
+*.xcresult

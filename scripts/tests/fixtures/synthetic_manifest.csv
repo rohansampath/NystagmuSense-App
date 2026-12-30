@@ -1,0 +1,9 @@
+trial_id,participant,trial_number,condition,direction,eligibility,split
+synthetic_1,P1,1,OKN,LEFT,primary,development
+synthetic_2,P1,2,OKN,RIGHT,primary,development
+synthetic_3,P1,3,FIXMOVE,LEFT,primary,development
+synthetic_4,P1,4,FIXMOVE,RIGHT,primary,development
+synthetic_5,P2,5,OKN,LEFT,primary,development
+synthetic_6,P2,6,OKN,RIGHT,primary,development
+synthetic_7,P2,7,FIXMOVE,LEFT,primary,development
+synthetic_8,P2,8,FIXMOVE,RIGHT,primary,development
