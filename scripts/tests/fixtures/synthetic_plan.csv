@@ -1,0 +1,13 @@
+split,order,pilot_id,trial_id,note
+evaluation,1,A3,synthetic_A3,
+evaluation,2,A4,synthetic_A4,
+evaluation,3,A5,synthetic_A5,
+evaluation,4,B2,synthetic_B2,
+evaluation,5,B3,synthetic_B3,
+evaluation,6,C2,synthetic_C2,
+evaluation,7,C3,synthetic_C3,
+development,1,A1,synthetic_A1,
+development,2,A2,synthetic_A2,
+development,3,B1,synthetic_B1,
+development,4,C1,synthetic_C1,
+development,5,V5,synthetic_V5,

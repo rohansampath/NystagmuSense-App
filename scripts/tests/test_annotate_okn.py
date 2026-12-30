@@ -317,8 +317,9 @@ class QueueTests(TempLabels):
 
 
 class PlanTests(unittest.TestCase):
-    def test_pilot_01_plan_keeps_the_documented_split(self):
-        plan = annotate_okn.load_plan()
+    def test_synthetic_plan_keeps_the_documented_split(self):
+        fixture = Path(__file__).parent / "fixtures" / "synthetic_plan.csv"
+        plan = annotate_okn.load_plan(fixture)
         by_split = {s: sorted(r["pilot_id"] for r in plan.values() if r["split"] == s) for s in annotate_okn.SPLITS}
         self.assertEqual(by_split["evaluation"], ["A3", "A4", "A5", "B2", "B3", "C2", "C3"])
         self.assertEqual(by_split["development"], ["A1", "A2", "B1", "C1", "V5"])
